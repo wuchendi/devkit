@@ -4,6 +4,10 @@ Curated list of development tools and services, prioritizing free or low-cost op
 
 ## 🌐 Domain Services
 
+### Domain Price Comparison
+
+- [TLD List](https://tld-list.com/) - Compare domain prices across registrars.
+
 ### Domain Purchase
 
 - [Spaceship](https://www.spaceship.com/) - Transparent pricing, beginner-friendly.
