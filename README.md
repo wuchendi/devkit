@@ -20,7 +20,7 @@ Curated list of development tools and services, prioritizing free or low-cost op
 ### Databases
 
 - 🟡 [Supabase](https://supabase.com/) - Open-source PostgreSQL with authentication and real-time features.
-- 🟡 [Turso](https://www.turso.io/) - Lightweight SQLite for edge computing.
+- 🟡 [Turso](https://turso.tech/) - Lightweight SQLite for edge computing.
 - 🟡 [Neon](https://neon.com/) - Serverless PostgreSQL, highly scalable.
 
 ### Caching
