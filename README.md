@@ -1,6 +1,19 @@
 # Developer Toolkit
 
-Curated list of development tools and services, prioritizing free or low-cost options. Covers domains, development, deployment, monitoring, content, and marketing for solo developers and small teams.
+Curated list of development tools and services, prioritizing free or low-cost options. Covers domains, development, deployment, monitoring, content, marketing, and local machine setup for solo developers and small teams.
+
+## 📑 Table of Contents
+
+- [🌐 Domain Services](#-domain-services)
+- [🛠️ Core Development Services](#️-core-development-services)
+- [🚀 Deployment & Monitoring](#-deployment--monitoring)
+- [💻 Developer Productivity Tools](#-developer-productivity-tools)
+- [📊 Content & Design](#-content--design)
+- [📈 Marketing & Analytics](#-marketing--analytics)
+- [🖥️ Local Environment Setup](#️-local-environment-setup)
+- [🔧 Other Utilities](#-other-utilities)
+- [📝 Notes](#-notes)
+- [📜 License](#-license)
 
 ## 🌐 Domain Services
 
@@ -123,6 +136,72 @@ Curated list of development tools and services, prioritizing free or low-cost op
 - [Ahrefs](https://ahrefs.com/) - Professional SEO and competitor analysis.
 - [SEMrush](https://www.semrush.com/) - Comprehensive SEO and marketing insights.
 - 🟢 [Ubersuggest](https://neilpatel.com/ubersuggest/) - Free keyword research tool.
+
+## 🖥️ Local Environment Setup
+
+Software lineup and system setup notes for macOS and Windows, useful when migrating to a new device or reinstalling.
+
+### General Apps
+
+- [WeChat](https://weixin.qq.com/)
+- [Telegram](https://telegram.org/)
+- [Chrome](https://www.google.com/chrome/) - Primary browser.
+- [Raycast](https://www.raycast.com/) - Launcher and productivity hub.
+- [Warp](https://www.warp.dev/) - Primary terminal emulator with AI-assisted commands.
+- [VS Code](https://code.visualstudio.com/) - Primary IDE.
+- [Cursor](https://cursor.com/) - Gradually replacing VS Code.
+- [JetBrains Toolbox](https://www.jetbrains.com/toolbox-app/)
+  - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - Mainly for backend code.
+- [Docker Desktop](https://www.docker.com/) - Containers and image management.
+- [DBeaver](https://dbeaver.io/) - Database client.
+- [Postman](https://www.postman.com/) - API debugging and testing.
+- [Snipaste](https://snipaste.com/) - Screenshot and pin-to-screen tool.
+
+### macOS
+
+- [Homebrew](https://brew.sh/) - Package manager (`brew install`).
+  - [smartmontools](https://apple.stackexchange.com/questions/135565/how-do-i-get-detailed-smart-disk-information-on-os-x-mavericks-or-later) - Disk health diagnostics.
+  - [tig](https://jonas.github.io/tig/doc/manual.html) - Friendlier git history viewer.
+  - [trash](https://hasseg.org/trash/) - Safer alternative to `rm -rf`.
+  - [tree](https://sourabhbajaj.com/mac-setup/iTerm/tree.html) - Display directory tree.
+- [Surge](https://nssurge.com/) - Network management.
+- [CleanMyMac](https://cleanmymac.com/) - System cleanup.
+- [App Cleaner & Uninstaller](https://app-cleaner.com/) - Application uninstaller.
+- [IINA](https://iina.io/) - Video player.
+- [Downie](https://software.charliemonroe.net/downie/) - Video downloader.
+- [Keka](https://www.keka.io/) - Archive utility.
+- [iStat Menus](https://bjango.com/mac/istatmenus/) - System monitoring.
+- [1Password](https://1password.com/) - Password manager.
+
+### Windows
+
+- [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install) - Linux subsystem for Windows.
+  - [Ubuntu](https://ubuntu.com/) - Ubuntu 24.04 LTS.
+- [v2rayN](https://github.com/2dust/v2rayN) - Network proxy client.
+- [TortoiseGit](https://tortoisegit.org/) - Windows shell interface for Git.
+- [Fiddler Everywhere](https://www.telerik.com/fiddler) - HTTP traffic capture.
+- [macOS-cursor](https://zhutix.com/ico/macos-cursor-21/) - Mouse cursor theme.
+- [PotPlayer](https://potplayer.info/) - Video player.
+
+### Development Environment
+
+- [Git](https://git-scm.com/)
+- [Node.js](https://nodejs.org/) - `npm install -g [pkg]`
+  - [nvm](https://github.com/nvm-sh/nvm)
+  - [nvm-windows](https://github.com/coreybutler/nvm-windows)
+  - [pnpm](https://pnpm.io/) - Drop-in replacement for npm.
+  - [serve](https://github.com/vercel/serve) - Static file serving and directory listing.
+- [Python](https://www.python.org/)
+- [Go](https://go.dev/)
+- [Rust](https://www.rust-lang.org/)
+  - [Visual Studio C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) - Required to compile C/C++ code on Windows.
+- [Java](https://www.java.com/)
+  - [JDK](https://adoptium.net/)
+  - [Maven](https://maven.apache.org/)
+
+### Misc
+
+- Wallpaper: [wallhaven](https://wallhaven.cc/w/5w2wz9)
 
 ## 🔧 Other Utilities
 
