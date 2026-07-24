@@ -5,6 +5,7 @@ Curated list of development tools and services, prioritizing free or low-cost op
 ## 📑 Table of Contents
 
 - [🌐 Domain Services](#-domain-services)
+- [☁️ Cloudflare Solo-Dev Stack (Summer 2026)](#️-cloudflare-solo-dev-stack-summer-2026)
 - [🛠️ Core Development Services](#️-core-development-services)
 - [🚀 Deployment & Monitoring](#-deployment--monitoring)
 - [💻 Developer Productivity Tools](#-developer-productivity-tools)
@@ -27,6 +28,36 @@ Curated list of development tools and services, prioritizing free or low-cost op
 - [Sav](https://www.sav.com/) - Affordable, high-value domains.
 - [Regery](https://www.regery.com/) - User-friendly, supports multiple extensions.
 - [Namecheap](https://www.namecheap.com/) - Free Whois privacy, budget-friendly.
+
+## ☁️ Cloudflare Solo-Dev Stack (Summer 2026)
+
+A capability-to-product map for building an entire application on Cloudflare as a solo developer or small team. Reference demos: [cf-demos.yusuke.run](https://cf-demos.yusuke.run/).
+
+| Capability | Cloudflare Product |
+| --- | --- |
+| Web app | [Workers](https://developers.cloudflare.com/workers/) |
+| Object storage | [R2](https://developers.cloudflare.com/r2/) |
+| SQL database | [D1](https://developers.cloudflare.com/d1/) |
+| Key-value store | [KV](https://developers.cloudflare.com/kv/) |
+| Session / stateful coordination | [Durable Objects](https://developers.cloudflare.com/durable-objects/) |
+| Scheduled / cron jobs | [Cron Triggers](https://developers.cloudflare.com/workers/configuration/cron-triggers/) |
+| Message queues | [Queues](https://developers.cloudflare.com/queues/) |
+| Retries, sleeps & long-running tasks | [Workflows](https://developers.cloudflare.com/workflows/) |
+| Email receiving & sending | [Email Routing](https://developers.cloudflare.com/email-routing/) (+ Workers `send_email` binding, sending is paid) ¹ |
+| Rate limiting | [Rate Limiting](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/) |
+| AI inference | [Workers AI](https://developers.cloudflare.com/workers-ai/) |
+| Vector database | [Vectorize](https://developers.cloudflare.com/vectorize/) |
+| Headless browser | [Browser Rendering](https://developers.cloudflare.com/browser-rendering/) ² |
+| Image resizing | [Images](https://developers.cloudflare.com/images/) |
+| Feature flags | No native product — roll your own with [KV](https://developers.cloudflare.com/kv/) or a third party ³ |
+| Caching | [Cache API](https://developers.cloudflare.com/workers/runtime-apis/cache/) |
+| Backend framework | [Hono](https://hono.dev/) |
+
+**Notes**
+
+1. `Email Routing` handles inbound forwarding; outbound sending is done via the Workers `send_email` binding (routed through Email Routing, capabilities are limited). There is no standalone "Email Sending" product. **Outbound sending requires a paid plan** — inbound routing is free.
+2. Cloudflare's headless-browser product is **Browser Rendering** (not "Browser Run").
+3. Cloudflare has no first-party feature-flags service (there is no product named "Flagship"); flags are typically implemented on top of KV or an external provider such as Flagsmith.
 
 ## 🛠️ Core Development Services
 
