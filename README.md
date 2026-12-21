@@ -203,6 +203,7 @@ Software lineup and system setup notes for macOS and Windows, useful when migrat
 - [Keka](https://www.keka.io/) - Archive utility.
 - [iStat Menus](https://bjango.com/mac/istatmenus/) - System monitoring.
 - [1Password](https://1password.com/) - Password manager.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Windows
 
